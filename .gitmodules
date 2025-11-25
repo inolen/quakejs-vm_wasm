@@ -1,0 +1,4 @@
+[submodule "ext/binaryen"]
+	path = ext/binaryen
+	url = https://github.com/WebAssembly/binaryen
+	shallow = true
